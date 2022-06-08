@@ -1,1 +1,1 @@
-page2
+welcome page2
